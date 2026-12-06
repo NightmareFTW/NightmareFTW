@@ -2,7 +2,7 @@
 
 <p align="center">
   Software developer building desktop tools, automation and games.<br>
-  Python · Java · JavaScript · C
+  Python · JavaScript · HTML · C
 </p>
 
 <p align="center">
@@ -53,7 +53,6 @@ All of them share the same idea: bring scattered information into one place.
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)

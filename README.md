@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nightmareftw.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-nightmareftw.github.io%2Fportfolio-0f172a?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://nightmareftw.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/diogo-borges-6737b2139"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://x.com/NightmareFTW"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://reddit.com/user/NightmareFTW"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"></a>
